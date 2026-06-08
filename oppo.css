@@ -11,20 +11,17 @@ body
 nav
 {
 	width:100%;
-	height:5%;
-	position:fixed;
-	background-color:blac;
-	justify-content:space-aroun;
 	display:flex;
 	gap:2%;
-	padding:1%;
+	padding:0.5;
+	position:relative;
+	background-color:skyblu;
 }
 
 .logo
 {
 	width:100%;
 	height:70px;
-	margin-top:-19px;
 	background-color:re;
 }
 
@@ -32,13 +29,15 @@ nav
 {
 	display:flex;
 	width:40%;
-	background-color:r;
-	gap:6%;
+	padding:1%;
+	gap:5%;
 	margin-top:0.4%;
 	color:grey;
 	font-size:bold;
 	font-size:18px;
 }
+
+
 
 .li:hover
 {
@@ -48,3 +47,163 @@ nav
 	
 }
 
+.li:hover + .drop1
+{
+	display:block;
+}
+
+
+.drop1
+{
+	border:1px solid blac;
+	width:95%;
+	height:300px;
+	text-align:center;
+	margin-top:0px;
+	padding:20px;
+	box-shadow: 2px 3px 10px white;
+	color:white;
+	position:absolute;
+	left:0px;
+	top:60px;
+	display:none;
+	background-color:lightgre;
+	
+}
+
+.phone
+{
+	display:flex;
+	gap:2%;
+	width:85%;
+	height:70%;
+	margin-left:5%;
+	padding:1%;
+	justify-content:space-around;
+}
+.titles
+{
+	display:flex;
+	gap:2%;
+	width:90%;
+	height:70%;
+	margin-left:5%;
+	padding:1%;
+	justify-content:space-around;
+}
+.tab
+{
+	display:flex;
+	gap:2%;
+	width:60%;
+	height:70%;
+	padding:1%;
+	margin:auto;
+	justify-content:space-around;
+}
+.audio
+{
+	display:flex;
+	gap:2%;
+	width:60%;
+	height:70%;
+	padding:1%;
+	margin:auto;
+	justify-content:space-around;
+}
+
+.mg
+{
+	margin:auto;
+	margin-left:37%;
+}
+
+.m1
+{
+	width:17%;
+	height:100%;
+	background-color:lightgre;
+	border-radius:20px;
+	padding:1%;
+}
+
+.img1
+{
+	width:90%;
+	height:80%;
+}
+
+.txt
+{
+	font-weight:bold;
+	color:black;
+	margin-top:2%;
+	
+}
+
+.nw
+{
+	color:green;
+	text-align:center;
+	font-weight:bold;
+}
+
+hr
+{
+	margin-top:5%;
+}
+
+.series
+{
+	display:flex;
+	width:50%;
+	background-color:re;
+	gap:4%;
+	margin-top:1%;
+	margin-left:2%;
+	
+}
+
+.s1
+{
+	border-bottom:1px solid black;
+	font-weight:bold;
+	color:black;
+	
+}
+
+.item1
+{
+	display:flex;
+}
+
+.btns
+{
+	width:50%;
+	background-color:re;
+	display:flex;
+	gap:5%;
+}
+
+.cmp
+{
+	width:20%;
+	background-color:lightgrey;
+	border-radius:10px;
+	padding:1%;
+	color:black;
+	font-weight:bold;
+	margin-top:1%;
+	margin-left:40%;
+}
+
+.vap
+{
+	width:25%;
+	border:1px solid black;
+	padding:1%;
+	border-radius:20px;
+	color:black;
+	margin-top:0.5%;
+	
+}
